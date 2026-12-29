@@ -1,0 +1,25 @@
+# Search behavior
+--smart-case
+--hidden
+--glob=!.git/
+
+# Output
+--line-number
+--heading
+--max-columns=200
+--max-columns-preview
+--sort=none
+
+# Gruvbox colors
+--colors=path:fg:131,165,152
+--colors=path:style:bold
+--colors=line:fg:146,131,116
+--colors=match:fg:250,189,47
+--colors=match:style:bold
+--colors=column:fg:146,131,116
+
+--glob=!node_modules/
+--glob=!target/
+--glob=!__pycache__/
+--glob=!.venv/
+--glob=!.cache/

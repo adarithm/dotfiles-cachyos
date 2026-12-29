@@ -1,0 +1,89 @@
+# Portable Arch / CachyOS repository packages
+# Derived from live MacBook `pacman -Qqen` on 2026-12-29, excluding Asahi/ARM/boot/debug packages.
+# Lines starting with # are ignored by install.sh.
+
+# Hyprland desktop & session
+hyprland
+hyprcursor
+hyprgraphics
+hypridle
+hyprland-guiutils
+hyprland-protocols
+hyprland-qt-support
+hyprlang
+hyprlauncher
+hyprlock
+hyprpaper
+hyprpicker
+hyprpolkitagent
+hyprsunset
+hyprutils
+xdg-desktop-portal-hyprland
+xdg-desktop-portal-gtk
+xorg-xwayland
+uwsm
+sddm
+waybar
+mako
+libnotify
+wl-clipboard
+cliphist
+grim
+slurp
+brightnessctl
+playerctl
+
+# Audio & networking (skip networkmanager/ufw if CachyOS already configured yours differently)
+pipewire
+pipewire-pulse
+pipewire-jack
+wireplumber
+pavucontrol
+networkmanager
+ufw
+
+# Fonts
+ttf-jetbrains-mono-nerd
+otf-font-awesome
+noto-fonts
+noto-fonts-cjk
+noto-fonts-emoji
+
+# Terminal & shell
+kitty
+zsh
+zsh-autosuggestions
+zsh-syntax-highlighting
+
+# CLI utilities & Yazi preview tools
+bat
+btop
+duf
+dust
+eza
+fd
+fzf
+git
+git-delta
+imagemagick
+jq
+lazygit
+man-db
+man-pages
+ncdu
+neovim
+resvg
+ripgrep
+rsync
+tealdeer
+unzip
+wget
+yazi
+zoxide
+7zip
+
+# Dev & system helpers
+base-devel
+openssh
+pacman-contrib
+rust

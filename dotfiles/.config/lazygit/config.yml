@@ -1,0 +1,37 @@
+gui:
+  nerdFontsVersion: "3"
+  showFileIcons: true
+  showRandomTip: false
+  showCommandLog: false
+  showBottomLine: true
+  border: rounded
+  mouseEvents: true
+  sidePanelWidth: 0.30
+  theme:
+    activeBorderColor:
+      - "#b8bb26"
+      - bold
+    inactiveBorderColor:
+      - "#665c54"
+    searchingActiveBorderColor:
+      - "#fabd2f"
+    optionsTextColor:
+      - "#83a598"
+    selectedLineBgColor:
+      - "#3c3836"
+    cherryPickedCommitBgColor:
+      - "#504945"
+    cherryPickedCommitFgColor:
+      - "#8ec07c"
+    unstagedChangesColor:
+      - "#fb4934"
+    defaultFgColor:
+      - "#ebdbb2"
+git:
+  diffRenderers:
+    - colorArg: always
+      command: delta --dark --paging=never --side-by-side=false
+os:
+  editPreset: nvim
+confirmOnQuit: false
+quitOnTopLevelReturn: true

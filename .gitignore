@@ -1,0 +1,11 @@
+# Defensive exclusions — keep secrets, history, and local backups out of Git
+*.bak
+*.bak-*
+.env
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+*history*
+*.log
+.DS_Store

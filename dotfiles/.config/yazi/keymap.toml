@@ -1,0 +1,24 @@
+[[mgr.prepend_keymap]]
+on = ["g", "c"]
+run = "cd ~/.config"
+desc = "Go to configuration"
+
+[[mgr.prepend_keymap]]
+on = ["g", "H"]
+run = "cd ~/.config/hypr"
+desc = "Go to Hyprland configuration"
+
+[[mgr.prepend_keymap]]
+on = ["g", "k"]
+run = "cd ~/.config/kitty"
+desc = "Go to Kitty configuration"
+
+[[mgr.prepend_keymap]]
+on = ["g", "z"]
+run = "cd ~/.config/zsh"
+desc = "Go to Zsh configuration"
+
+[[mgr.prepend_keymap]]
+on = ["g", "e"]
+run = "cd /etc"
+desc = "Go to system configuration"

@@ -1,0 +1,68 @@
+[user]
+	name = Adam Ceklarz
+	email = cs.eklarz@gmail.com
+
+[core]
+    editor = nvim
+    pager = delta
+	excludesFile = /home/adam/.config/git/ignore
+
+[init]
+    defaultBranch = main
+
+[push]
+    default = simple
+    autoSetupRemote = true
+
+[pull]
+    ff = only
+
+[fetch]
+    prune = true
+
+[diff]
+    algorithm = histogram
+    colorMoved = default
+
+[merge]
+    conflictstyle = zdiff3
+
+[rerere]
+    enabled = true
+
+[branch]
+    sort = -committerdate
+
+[tag]
+    sort = version:refname
+
+[column]
+    ui = auto
+
+[help]
+    autocorrect = prompt
+
+[interactive]
+    diffFilter = delta --color-only
+
+[delta]
+    navigate = true
+    dark = true
+    side-by-side = true
+    line-numbers = true
+    syntax-theme = gruvbox-dark
+    hyperlinks = true
+
+    minus-style = syntax "#3c2929"
+    minus-emph-style = syntax "#663333"
+
+    plus-style = syntax "#293629"
+    plus-emph-style = syntax "#3d5233"
+
+    line-numbers-left-style = "#928374"
+    line-numbers-right-style = "#928374"
+
+    file-style = "#83a598" bold
+    file-decoration-style = "#504945" box
+    hunk-header-style = syntax
+    hunk-header-decoration-style = "#665c54" box

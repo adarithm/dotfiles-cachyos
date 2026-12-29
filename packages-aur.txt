@@ -1,0 +1,6 @@
+# Foreign / AUR packages derived from live MacBook `pacman -Qqem` on 2026-12-29.
+# Installed with paru if available. Lines starting with # are skipped.
+
+oh-my-posh
+helium-browser-bin
+# antigravity-cli
